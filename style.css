@@ -1,0 +1,294 @@
+/* Reset */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+/* Body */
+
+body{
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:#0f172a;
+
+    padding:20px;
+
+    font-family:'Poppins', sans-serif;
+}
+
+/* Certificate */
+
+.certificate{
+    width:100%;
+
+    max-width:1200px;
+
+    min-height:700px;
+
+    background:white;
+
+    border-radius:35px;
+
+    padding:70px;
+
+    position:relative;
+
+    overflow:hidden;
+
+    box-shadow:
+        0 20px 50px rgba(0,0,0,0.45);
+
+    border:12px solid #2563eb;
+}
+
+/* Decorative Circles */
+
+.circle{
+    position:absolute;
+
+    border-radius:50%;
+
+    background:
+        rgba(37,99,235,0.08);
+}
+
+/* Circle One */
+
+.one{
+    width:300px;
+    height:300px;
+
+    top:-120px;
+    left:-100px;
+}
+
+/* Circle Two */
+
+.two{
+    width:220px;
+    height:220px;
+
+    bottom:-80px;
+    right:-70px;
+}
+
+/* Header */
+
+.top{
+    text-align:center;
+
+    position:relative;
+
+    z-index:10;
+}
+
+/* Tag */
+
+.tag{
+    display:inline-block;
+
+    padding:10px 24px;
+
+    border-radius:40px;
+
+    background:#eff6ff;
+
+    color:#2563eb;
+
+    font-size:14px;
+
+    letter-spacing:2px;
+
+    margin-bottom:25px;
+
+    font-weight:600;
+}
+
+/* Main Heading */
+
+.top h1{
+    font-size:80px;
+
+    color:#111827;
+
+    font-family:'Cinzel', serif;
+
+    margin-bottom:40px;
+}
+
+/* Content */
+
+.content{
+    text-align:center;
+
+    position:relative;
+
+    z-index:10;
+}
+
+/* Subtitle */
+
+.sub{
+    font-size:22px;
+
+    color:#64748b;
+
+    margin-bottom:25px;
+}
+
+/* Name */
+
+.content h2{
+    font-size:70px;
+
+    color:#2563eb;
+
+    margin-bottom:30px;
+
+    font-weight:700;
+}
+
+/* Description */
+
+.description{
+    font-size:22px;
+
+    line-height:2;
+
+    color:#334155;
+
+    max-width:800px;
+
+    margin:auto;
+}
+
+/* Footer */
+
+.footer{
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    margin-top:80px;
+
+    position:relative;
+
+    z-index:10;
+}
+
+/* Signature */
+
+.signature{
+    text-align:center;
+}
+
+/* Line */
+
+.line{
+    width:220px;
+
+    height:2px;
+
+    background:#111827;
+
+    margin-bottom:12px;
+}
+
+/* Signature Text */
+
+.signature span{
+    color:#64748b;
+
+    font-size:15px;
+}
+
+/* Seal */
+
+.seal{
+    width:120px;
+    height:120px;
+
+    border-radius:50%;
+
+    background:
+        linear-gradient(
+            135deg,
+            #2563eb,
+            #7c3aed
+        );
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:white;
+
+    font-size:48px;
+
+    font-weight:700;
+
+    box-shadow:
+        0 10px 30px rgba(37,99,235,0.3);
+}
+
+/* Responsive */
+
+@media(max-width:900px){
+
+    .certificate{
+        padding:50px 30px;
+    }
+
+    .top h1{
+        font-size:56px;
+    }
+
+    .content h2{
+        font-size:50px;
+    }
+
+    .description{
+        font-size:18px;
+    }
+
+    .footer{
+        flex-direction:column;
+
+        gap:40px;
+    }
+}
+
+@media(max-width:500px){
+
+    .top h1{
+        font-size:40px;
+    }
+
+    .content h2{
+        font-size:38px;
+    }
+
+    .sub{
+        font-size:18px;
+    }
+
+    .description{
+        font-size:16px;
+    }
+
+    .line{
+        width:180px;
+    }
+}
